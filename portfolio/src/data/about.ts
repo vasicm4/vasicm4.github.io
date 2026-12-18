@@ -10,13 +10,22 @@ export type Entry = {
 
 export const experience: Entry[] = [
     {
+        title: "AI Engineer",
+        org: "TKH AI Technology",
+        period: "2026 – Present",
+        points: [
+            "Building AI agents and the AI workflows around them.",
+            "Fine-tuning large language models.",
+        ],
+    },
+    {
         title: "Software Engineer",
         org: "WolkAbout",
-        period: "Nov 2025 – Present",
+        period: "Nov 2025 – 2026",
         place: "Novi Sad, Serbia",
         note: "Joined as a Software Engineer Intern in November 2025.",
         points: [
-            "Working with the R&D team on an agentic AI workflow, integrating LangChain and the Model Context Protocol (MCP) to connect LLMs to live industrial data sources.",
+            "Worked with the R&D team on an agentic AI workflow, integrating LangChain and the Model Context Protocol (MCP) to connect LLMs to live industrial data sources.",
             "Fine-tuned a prompt-screening guardrail classifier with LoRA on 1,200 production and synthetic adversarial prompts. It replaced an LLM-based check and cut latency from 5 s to 1 s at equal recall on unsafe prompts.",
             "Built and maintained a simulator that lets engineers validate the platform's data ingestion pipelines without physical industrial hardware.",
             "Integrated services into the platform with the core engineering team to extend its industrial interoperability.",
