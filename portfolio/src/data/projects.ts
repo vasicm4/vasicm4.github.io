@@ -21,6 +21,16 @@ const gh = (name: string) => `https://github.com/vasicm4/${name}`;
 // everything else is listed by year below them.
 export const projects: Project[] = [
     {
+        name: "remfold",
+        repo: gh("remfold"),
+        tagline: "Open-source long-term memory for AI agents, inspired by the published MemCurrent design: an episodic log, markdown memory files and offline dreaming that folds sessions into them. Reaches full-context accuracy on a LoCoMo subset with a tenth of the tokens.",
+        tech: ["Python", "PostgreSQL", "pgvector", "MCP", "LiteLLM"],
+        period: "Dec 2026",
+        year: 2026,
+        featured: true,
+        post: "/blog/remfold",
+    },
+    {
         name: "forkasm",
         repo: gh("forkasm"),
         tagline: "Fork a running WebAssembly sandbox (memory, globals, WASI state and filesystem) in about 100 µs, so an AI agent can branch mid-task and keep the best path.",

@@ -1,6 +1,7 @@
 import forkasm from "./forkasm.md?raw";
 import usageWarehouse from "./usage-warehouse.md?raw";
 import kwsAccent from "./kws-accent-robustness.md?raw";
+import remfold from "./remfold.md?raw";
 
 export type Post = {
     slug: string;
@@ -14,6 +15,15 @@ export type Post = {
 
 // Newest first.
 export const posts: Post[] = [
+    {
+        slug: "remfold",
+        title: "Remfold: open-source agent memory that dreams",
+        summary:
+            "Long-term memory for AI agents, built on the published MemCurrent design: an episodic diary, markdown memory files and offline dreaming, all in Postgres. What the benchmark says, a bug the demo found, and where my numbers disagree with Databricks'.",
+        date: "2026-12-18",
+        tags: ["Python", "AI agents", "Postgres"],
+        body: remfold,
+    },
     {
         slug: "usage-warehouse",
         title: "I ran my data warehouse design doc until it broke",
