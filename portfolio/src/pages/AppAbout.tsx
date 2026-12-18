@@ -11,8 +11,8 @@ function AppAbout() {
                     <div className="flex flex-col gap-5">
                         <h1 className="text-3xl font-bold md:text-4xl">About</h1>
                         <p className="max-w-prose text-lg leading-relaxed">
-                            I'm a Software Engineer at <span className="font-semibold">WolkAbout</span> in Novi Sad, where I work
-                            with the R&amp;D team on agentic AI for industrial data. I'm also studying Software
+                            I'm an AI Engineer at <span className="font-semibold">TKH AI Technology</span>, where I work on
+                            AI agents, AI workflows and LLM fine-tuning. I'm also studying Software
                             Engineering at the Faculty of Technical Sciences, University of Novi Sad.
                         </p>
                         <p className="max-w-prose text-lg leading-relaxed text-muted-foreground">
